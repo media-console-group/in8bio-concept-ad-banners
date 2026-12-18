@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>IN8bio, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@500;600;700;800&amp;family=PT+Sans:wght@400;700&amp;family=Fira+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  IN8bio, Inc. — IR display banner, 300x600 — Concept A: Photo / Dark.
+  Promotes: https://media-console-group.github.io/in8bio-ir-concept/
+  Full-bleed real photography per slide (Ken Burns zoom + scrims), a
+  floating stat chip, persistent logo/ticker chrome, stat row + CTA +
+  forward-looking-statements line. Concept C is generated from this file
+  (scripts/build_concept_c.py), so re-run that after every edit here.
+  Every slide's copy and stat must come from the live IR site.
+-->
+
+<div id="banner" aria-label="IN8bio, Inc. investor relations advertisement">
+
+  <div id="slides">
+    <!-- Slide 1: Overview -->
+    <section class="slide" data-index="0">
+      <img class="slide-bg s1" src="assets/slide-1.jpg" alt="Round, ruffled cells tinted in IN8bio blue, from the IN8bio IR page">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">3 <em>programs</em></span>
+          <span class="chip-label">Built on one cell type:<br>gamma-delta (&gamma;&delta;) T cells</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">IN8bio &middot; Nasdaq: INAB</div>
+          <h1>Harnessing<br>gamma-delta<br><em>T cells.</em></h1>
+          <p>Investigational treatments for autoimmune disease and cancer.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 2: Leukemia -->
+    <section class="slide" data-index="1">
+      <img class="slide-bg s2" src="assets/slide-2.jpg" alt="Ruffled white cells on a blue-green ground, from the IN8bio IR page">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">8 <em>of 10</em></span>
+          <span class="chip-label">Evaluable AML patients alive and<br>relapse-free at one year</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">INB-100 &middot; Phase 1 &middot; ASH 2026</div>
+          <h1>One infusion,<br>remissions<br><em>in years.</em></h1>
+          <p>Longest ongoing remission exceeds 6.5 years. Data as of Oct 30, 2026.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 3: T cell engager -->
+    <section class="slide" data-index="2">
+      <img class="slide-bg s3" src="assets/slide-3.jpg" alt="Colorized micrograph of a T cell in blue, from the IN8bio IR page">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">3 <em>tissues</em></span>
+          <span class="chip-label">Blood, spleen, bone marrow: B cells<br>fully depleted (mouse model)</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">INB-619 &middot; Preclinical &middot; Dec 2026</div>
+          <h1>Complete B cell<br>depletion, CRS<br><em>cytokines low.</em></h1>
+          <p>Lupus mouse model: IL-6, TNF-&alpha; and IL-2 stayed below quantification limits.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 4: Glioblastoma -->
+    <section class="slide" data-index="3">
+      <img class="slide-bg s4" src="assets/slide-4.jpg" alt="Axial MRI brain scan with a ring-shaped tumor, INB-200 patient 017 at diagnosis, from the IN8bio IR page">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">13.0 <em>vs 6.6</em></span>
+          <span class="chip-label">Months median PFS, repeat dose<br>vs standard of care (not randomized)</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">INB-200/400 &middot; Glioblastoma</div>
+          <h1>Phase 1 results,<br>peer-reviewed<br><em>and published.</em></h1>
+          <p>Journal of Clinical Oncology, Jul 2026. Final Phase 1 data at SNO, Nov 2026.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — sits above the rotating slides -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <div id="logo"><img class="lockup" src="assets/logo-white.png" alt="IN8bio" width="84" height="32"></div>
+    <div id="eyebrow">NASDAQ:&nbsp;INAB<br>INVESTOR&nbsp;RELATIONS</div>
+  </header>
+
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Market proof"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Platform"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Strategic position"></button>
+    </div>
+
+    <div id="stat-row">
+      <div class="stat">
+        <span class="stat-num">6.5+ <em>yrs</em></span>
+        <span class="stat-label">Longest INB-100 remission</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">Orphan <em>Drug</em></span>
+        <span class="stat-label">INB-400, malignant glioma</span>
+      </div>
+    </div>
+
+    <a href="#" id="cta">
+      <span>Explore IN8bio IR</span>
+      <svg viewBox="0 0 16 16" id="cta-arrow" aria-hidden="true"><path d="M4 8h8M8 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <p id="disclosure">All IN8bio candidates are investigational and not FDA-approved. Early results may not predict later ones. Forward-looking statements, incl. study timing and results. See SEC filings for risk factors.</p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

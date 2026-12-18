@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>IN8bio, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  IN8bio, Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/in8bio-ir-concept/
+  Styled from the company's own CORPORATE website (https://in8bio.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. This build (in8bio.com) uses:
+    1 hero (header-video still) -> 2-4 image + text splits, as on the homepage.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Re-module a slide if the site has no such
+  module. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="IN8bio, Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1 — Overview -->
+    <section class="slide m-hero" data-index="0">
+      <!-- Module: in8bio.com homepage hero (header video, .row-background), a still from the site's own
+           IN8bio_header video under the 40% black shade, white PT Sans title, no panel. Facts: [IR] description. -->
+      <img class="d-photo" src="assets/slide-1.jpg" alt="Illustrative image: a clinician's hand on an older patient's shoulder, from the in8bio.com header video">
+      <span class="hero-cap">Illustrative image</span>
+      <div class="hero-panel">
+        <p class="d-eyebrow on-dark">Harnessing gamma-delta T cells</p>
+        <h2>The Next Generation of Cellular Therapies</h2>
+        <p class="hero-desc">IN8bio is developing investigational treatments for autoimmune disease and cancer powered by gamma-delta (&gamma;&delta;) T cells, a rare but potent immune cell.</p>
+      </div>
+    </section>
+
+    <!-- Slide 2 — Leukemia -->
+    <section class="slide m-split" data-index="1">
+      <!-- Module: in8bio.com "A Strategic Vision" split (its infusion photo). Facts: [ASH Dec 14 2026] 8 of 10, 6.5+ years. -->
+      <figure class="split-fig">
+        <img class="split-photo" src="assets/slide-2.jpg" alt="Illustrative image: gloved hands preparing an infusion line, from in8bio.com">
+        <figcaption>Illustrative image</figcaption>
+      </figure>
+      <div class="split-card">
+        <p class="d-eyebrow">Leukemia &middot; INB-100 &middot; Phase 1</p>
+        <h2>One Infusion, Remissions Measured in Years</h2>
+        <p class="split-body">Donor-derived &gamma;&delta; T cells, given once after a half-matched transplant in high-risk AML. Data as of Oct&nbsp;30,&nbsp;2026.</p>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">8 of 10</p>
+            <p class="d-label">Evaluable patients alive and relapse-free at one year</p>
+          </div>
+          <div class="d-stat">
+            <p class="d-value">6.5+ yrs</p>
+            <p class="d-label">Longest ongoing remission</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3 — T cell engager -->
+    <section class="slide m-split" data-index="2">
+      <!-- Module: in8bio.com "Our DeltEx Platform" split (its lab photo). Facts: [PR Dec 17 2026] mouse SLE model. -->
+      <figure class="split-fig">
+        <img class="split-photo" src="assets/slide-3.jpg" alt="Illustrative image: scientists with a pipette and sample tube in a lab, from in8bio.com">
+        <figcaption>Illustrative image</figcaption>
+      </figure>
+      <div class="split-card">
+        <p class="d-eyebrow">INB-619 &middot; Preclinical &middot; Dec 2026</p>
+        <h2>Complete B Cell Depletion in a Lupus Model</h2>
+        <p class="split-body">In a mouse model of lupus, the &gamma;&delta; T cell engager INB-619:</p>
+        <ul class="d-list">
+          <li>Depleted B cells in blood, spleen and bone marrow</li>
+          <li>Kept IL-6, TNF-&alpha; and IL-2 below quantification limits</li>
+          <li>Expanded both V&delta;1 and V&delta;2 &gamma;&delta; T cells</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 4 — Glioblastoma -->
+    <section class="slide m-split" data-index="3">
+      <!-- Module: in8bio.com "Our Company" split (its MRI photo). Facts: [SNO Nov 16 2026][JCO Jul 9 2026][10-K] ODD. -->
+      <figure class="split-fig">
+        <img class="split-photo" src="assets/slide-4.jpg" alt="MRI brain scans on a light box, from in8bio.com">
+      </figure>
+      <div class="split-card">
+        <p class="d-eyebrow">Glioblastoma &middot; INB-200/400</p>
+        <h2>Phase 1 Results Published in the Journal of Clinical Oncology</h2>
+        <p class="split-body">Median progression-free survival with repeat dosing vs standard-of-care controls (not randomized):</p>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">13.0 <span class="d-vs">vs</span> 6.6</p>
+            <p class="d-label">Months, 14 vs 10 patients</p>
+          </div>
+          <div class="d-stat">
+            <p class="d-value">Orphan</p>
+            <p class="d-label">FDA designation, INB-400</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.png" alt="IN8bio" width="62" height="28">
+    <span id="ticker">NASDAQ:&nbsp;INAB</span>
+  </header>
+
+  <!-- Slider controls: round buttons in the site's heading blue -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Leukemia"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: INB-619"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Glioblastoma"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Investors &amp; News</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>All IN8bio candidates are investigational and not FDA-approved. Early results may not predict later ones. Forward-looking statements, incl. study timing and results. See SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
